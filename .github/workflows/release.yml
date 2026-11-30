@@ -148,7 +148,7 @@ jobs:
     if: always() && (github.event_name == 'workflow_dispatch' || needs.github-release.result == 'success')
     permissions:
       contents: read
-    uses: Pepebits/release-announce/.github/workflows/announce.yml@e9317dc9f0f45d0b350974a54733d4d44c48e0c5 # v1
+    uses: Pepebits/release-announce/.github/workflows/announce.yml@6cc37df053991768501f24cb215bca7a85805437 # v1
     with:
       tag: ${{ inputs.tag || github.ref_name }}
       chat: ${{ inputs.chat || 'announcements' }}
