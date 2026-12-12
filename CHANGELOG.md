@@ -7,6 +7,17 @@ in the announcement come from its section here.
 
 ## [Unreleased]
 
+## [0.1.7] — 2026-12-12
+
+### Security
+
+- The Docker image now gets Alpine's OS security updates again: the build cache was reusing the layer that applies them, so fixes such as BusyBox (CVE-2026-140044) and OpenSSL (CVE-2026-107494, CVE-2026-124709) never reached the image. That layer is now rebuilt every day.
+- `minimatch` 11.0.10 and `glob` 14.0.7, which fix high and medium vulnerabilities.
+
+### Changed
+
+- Development and CI dependencies updated: `@tailwindcss/cli`, `vitest` and `docker/login-action`. No change in behaviour.
+
 ## [0.1.6] — 2026-11-09
 
 ### Security
@@ -107,7 +118,8 @@ First public release.
 - Export / import of the workspace; full backup from the server CLI.
 - Docker image for amd64 and arm64.
 
-[Unreleased]: https://github.com/Pepebits/ghost-connector/compare/v0.1.6...HEAD
+[Unreleased]: https://github.com/Pepebits/ghost-connector/compare/v0.1.7...HEAD
+[0.1.7]: https://github.com/Pepebits/ghost-connector/compare/v0.1.6...v0.1.7
 [0.1.6]: https://github.com/Pepebits/ghost-connector/compare/v0.1.5...v0.1.6
 [0.1.5]: https://github.com/Pepebits/ghost-connector/compare/v0.1.4...v0.1.5
 [0.1.4]: https://github.com/Pepebits/ghost-connector/compare/v0.1.3...v0.1.4
