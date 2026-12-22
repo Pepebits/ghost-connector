@@ -7,6 +7,20 @@ in the announcement come from its section here.
 
 ## [Unreleased]
 
+## [0.1.8] — 2026-12-22
+
+### Security
+
+- The Docker image includes the latest BusyBox fixes from Alpine: two high-severity memory errors, in `wget` when resuming an FTP download (CVE-2026-124747) and in the shell (CVE-2026-38754).
+
+### Changed
+
+- Dependencies updated, among them `fastify`, `sharp`, `sanitize-html`, `marked`, `undici`, `openai` and the Ghost Admin API client.
+
+### Fixed
+
+- README: the steps to use the published image with `docker-compose.yml` made Compose stop with an error.
+
 ## [0.1.7] — 2026-12-12
 
 ### Security
@@ -118,7 +132,8 @@ First public release.
 - Export / import of the workspace; full backup from the server CLI.
 - Docker image for amd64 and arm64.
 
-[Unreleased]: https://github.com/Pepebits/ghost-connector/compare/v0.1.7...HEAD
+[Unreleased]: https://github.com/Pepebits/ghost-connector/compare/v0.1.8...HEAD
+[0.1.8]: https://github.com/Pepebits/ghost-connector/compare/v0.1.7...v0.1.8
 [0.1.7]: https://github.com/Pepebits/ghost-connector/compare/v0.1.6...v0.1.7
 [0.1.6]: https://github.com/Pepebits/ghost-connector/compare/v0.1.5...v0.1.6
 [0.1.5]: https://github.com/Pepebits/ghost-connector/compare/v0.1.4...v0.1.5
