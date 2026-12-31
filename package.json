@@ -39,7 +39,7 @@
   "dependencies": {
     "@fastify/cookie": "^11.1.6",
     "@fastify/formbody": "^9.0.2",
-    "@fastify/static": "^10.1.10",
+    "@fastify/static": "^11.0.0",
     "@tryghost/admin-api": "^1.14.17",
     "commander": "^15.1.0",
     "dotenv": "^18.0.10",
