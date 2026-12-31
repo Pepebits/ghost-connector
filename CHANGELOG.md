@@ -7,6 +7,17 @@ in the announcement come from its section here.
 
 ## [Unreleased]
 
+## [0.1.9] — 2026-12-31
+
+### Security
+
+- `domutils` 4.1.2, which fixes two high-severity vulnerabilities (CVE-2026-145164 and CVE-2026-145165: crafted HTML could use excessive memory or CPU) and several medium ones. The panel uses it to clean HTML.
+- `minimatch` 11.0.31 and `glob` 15, which fix medium and low vulnerabilities.
+
+### Changed
+
+- Dependencies updated: `@fastify/static` 11, `openai` and `marked`.
+
 ## [0.1.8] — 2026-12-22
 
 ### Security
@@ -132,7 +143,8 @@ First public release.
 - Export / import of the workspace; full backup from the server CLI.
 - Docker image for amd64 and arm64.
 
-[Unreleased]: https://github.com/Pepebits/ghost-connector/compare/v0.1.8...HEAD
+[Unreleased]: https://github.com/Pepebits/ghost-connector/compare/v0.1.9...HEAD
+[0.1.9]: https://github.com/Pepebits/ghost-connector/compare/v0.1.8...v0.1.9
 [0.1.8]: https://github.com/Pepebits/ghost-connector/compare/v0.1.7...v0.1.8
 [0.1.7]: https://github.com/Pepebits/ghost-connector/compare/v0.1.6...v0.1.7
 [0.1.6]: https://github.com/Pepebits/ghost-connector/compare/v0.1.5...v0.1.6
